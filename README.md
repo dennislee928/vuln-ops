@@ -1,6 +1,6 @@
 # vuln-ops
 
-Private operations repo for [vuln-sentinel](https://github.com/dennislee928/vuln-sentinel).
+Private operations repo for [vuln-sentinel](https://github.com/BabyGrootCICD/cve_validator_patcher).
 
 - `reports/{date}.md`: the daily intel report and the exposure status of every repository I own or reach through my orgs
 - `archive/{date}/`: a day's report, advisories, findings and resolution metrics, moved here once all its findings are resolved
