@@ -55681,7 +55681,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -55692,9 +55692,13 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
       "finding": {
@@ -55714,7 +55718,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -55725,9 +55729,13 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -55747,7 +55755,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -55758,8 +55766,12 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -58168,7 +58180,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -58179,9 +58191,13 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
       "finding": {
@@ -58201,7 +58217,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -58212,9 +58228,13 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -58234,7 +58254,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -58245,8 +58265,12 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -60655,7 +60679,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -60666,9 +60690,13 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
       "finding": {
@@ -60688,7 +60716,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -60699,9 +60727,13 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -60721,7 +60753,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -60732,8 +60764,12 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -63142,7 +63178,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -63153,9 +63189,13 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
       "finding": {
@@ -63175,7 +63215,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -63186,9 +63226,13 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -63208,7 +63252,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -63219,8 +63263,12 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -65629,7 +65677,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -65640,9 +65688,13 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
       "finding": {
@@ -65662,7 +65714,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -65673,9 +65725,13 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -65695,7 +65751,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -65706,8 +65762,12 @@
         "body_hash": 13627995529361464191,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/BabyGrootCICD/modern_hospital_information_system/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -74908,7 +74968,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -74919,8 +74979,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6840": {
@@ -74941,7 +75005,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -74952,8 +75016,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6842": {
@@ -74974,7 +75042,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -74985,8 +75053,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6872": {
@@ -75007,7 +75079,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -75018,8 +75090,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6873": {
@@ -75040,7 +75116,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -75051,8 +75127,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6875": {
@@ -75073,7 +75153,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -75084,8 +75164,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6876": {
@@ -75106,7 +75190,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -75117,8 +75201,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6877": {
@@ -75139,7 +75227,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -75150,8 +75238,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6878": {
@@ -75172,7 +75264,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -75183,8 +75275,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6879": {
@@ -75205,7 +75301,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -75216,8 +75312,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6881": {
@@ -75238,7 +75338,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -75249,8 +75349,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6883": {
@@ -75271,7 +75375,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -75282,8 +75386,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6885": {
@@ -75304,7 +75412,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -75315,8 +75423,12 @@
         "body_hash": 5472809910145928652,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 10,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/10",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp:GHSA-8wmf-6v46-5gfg": {
@@ -87155,7 +87267,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -87166,9 +87278,13 @@
         "body_hash": 17447409942916412794,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `backend/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 15,
+        "url": "https://github.com/Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis/pull/15",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis:backend/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -87188,7 +87304,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -87199,8 +87315,12 @@
         "body_hash": 17447409942916412794,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 15,
+        "url": "https://github.com/Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis/pull/15",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis:go.mod:Go:github.com/klauspost/compress:GHSA-259r-337f-4rfw": {
@@ -87221,7 +87341,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -87232,9 +87352,13 @@
         "body_hash": 17447409942916412794,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 15,
+        "url": "https://github.com/Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis/pull/15",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis:go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
       "finding": {
@@ -87254,7 +87378,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -87265,9 +87389,13 @@
         "body_hash": 17447409942916412794,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 15,
+        "url": "https://github.com/Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis/pull/15",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis:go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -87287,7 +87415,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -87298,8 +87426,12 @@
         "body_hash": 17447409942916412794,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 15,
+        "url": "https://github.com/Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis/pull/15",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis:go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -89656,7 +89788,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -89667,9 +89799,13 @@
         "body_hash": 7794513033216617732,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `house-edge-sniper/go-coordinator/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/On-chain-Casino-Arb-Bot-/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/On-chain-Casino-Arb-Bot-:house-edge-sniper/go-coordinator/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -89689,7 +89825,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -89700,8 +89836,12 @@
         "body_hash": 7794513033216617732,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/On-chain-Casino-Arb-Bot-/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/On-chain-Casino-Arb-Bot-:house-edge-sniper/go-coordinator/go.mod:Go:github.com/redis/go-redis/v9:GO-2025-3540": {
@@ -111089,7 +111229,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111100,8 +111240,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6840": {
@@ -111122,7 +111266,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111133,8 +111277,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6842": {
@@ -111155,7 +111303,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111166,8 +111314,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6872": {
@@ -111188,7 +111340,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111199,8 +111351,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6873": {
@@ -111221,7 +111377,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111232,8 +111388,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6875": {
@@ -111254,7 +111414,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111265,8 +111425,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6876": {
@@ -111287,7 +111451,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111298,8 +111462,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6877": {
@@ -111320,7 +111488,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111331,8 +111499,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6878": {
@@ -111353,7 +111525,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111364,8 +111536,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6879": {
@@ -111386,7 +111562,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111397,8 +111573,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6881": {
@@ -111419,7 +111599,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111430,8 +111610,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6883": {
@@ -111452,7 +111636,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111463,8 +111647,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6885": {
@@ -111485,7 +111673,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -111496,8 +111684,12 @@
         "body_hash": 2095960921083213820,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp:GHSA-8wmf-6v46-5gfg": {
@@ -160013,7 +160205,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -160024,9 +160216,13 @@
         "body_hash": 2855569900545239639,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `smartcity-backend/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/shipeng-backend-api-multi-tanent-/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/shipeng-backend-api-multi-tanent-:smartcity-backend/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
       "finding": {
@@ -160046,7 +160242,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -160057,9 +160253,13 @@
         "body_hash": 2855569900545239639,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `smartcity-backend/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/shipeng-backend-api-multi-tanent-/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/shipeng-backend-api-multi-tanent-:smartcity-backend/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -160079,7 +160279,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -160090,8 +160290,12 @@
         "body_hash": 2855569900545239639,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/shipeng-backend-api-multi-tanent-/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/shipeng-backend-api-multi-tanent-:smartcity-backend/go.mod:Go:github.com/vektah/gqlparser/v2:GHSA-2hmf-46v7-v6fx": {
@@ -168949,7 +169153,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -168960,8 +169164,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6840": {
@@ -168982,7 +169190,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -168993,8 +169201,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6842": {
@@ -169015,7 +169227,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -169026,8 +169238,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6872": {
@@ -169048,7 +169264,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -169059,8 +169275,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6873": {
@@ -169081,7 +169301,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -169092,8 +169312,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6875": {
@@ -169114,7 +169338,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -169125,8 +169349,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6876": {
@@ -169147,7 +169375,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -169158,8 +169386,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6877": {
@@ -169180,7 +169412,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -169191,8 +169423,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6878": {
@@ -169213,7 +169449,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -169224,8 +169460,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6879": {
@@ -169246,7 +169486,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -169257,8 +169497,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6881": {
@@ -169279,7 +169523,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -169290,8 +169534,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6883": {
@@ -169312,7 +169560,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -169323,8 +169571,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:github.com/labstack/echo/v4:GO-2026-6885": {
@@ -169345,7 +169597,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -169356,8 +169608,12 @@
         "body_hash": 76852563021105585,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -194986,7 +195242,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -194997,8 +195253,12 @@
         "body_hash": 12356438746604313562,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream:GHSA-xmrv-pmrh-hhx2": {
@@ -195625,7 +195885,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -195636,9 +195896,13 @@
         "body_hash": 5796205502948897931,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
       "finding": {
@@ -195658,7 +195922,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -195669,9 +195933,13 @@
         "body_hash": 5796205502948897931,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v1.18.7 failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -195691,7 +195959,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -195702,8 +195970,12 @@
         "body_hash": 5796205502948897931,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GHSA-23wf-92cp-8pcj": {
@@ -196279,7 +196551,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196290,8 +196562,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6840": {
@@ -196312,7 +196588,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196323,8 +196599,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6842": {
@@ -196345,7 +196625,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196356,8 +196636,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6872": {
@@ -196378,7 +196662,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196389,8 +196673,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6873": {
@@ -196411,7 +196699,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196422,8 +196710,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6875": {
@@ -196444,7 +196736,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196455,8 +196747,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6876": {
@@ -196477,7 +196773,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196488,8 +196784,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6877": {
@@ -196510,7 +196810,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196521,8 +196821,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6878": {
@@ -196543,7 +196847,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196554,8 +196858,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6879": {
@@ -196576,7 +196884,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196587,8 +196895,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6881": {
@@ -196609,7 +196921,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196620,8 +196932,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6883": {
@@ -196642,7 +196958,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196653,8 +196969,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/labstack/echo/v4:GO-2026-6885": {
@@ -196675,7 +196995,7 @@
         "new_today": false
       },
       "day": "2026-11-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-06T07:10:01.018821547Z",
       "last_seen": "2026-11-06T07:10:01.018821547Z",
       "resolved_at": null,
@@ -196686,8 +197006,12 @@
         "body_hash": 4454399063531273310,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 105,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS/pull/105",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/Cloud_Console_IDS-IPS:go.mod:Go:github.com/quic-go/quic-go:GHSA-vvgj-x9jq-8cj9": {
