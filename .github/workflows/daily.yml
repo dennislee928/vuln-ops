@@ -21,12 +21,11 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version: stable
-      - uses: BabyGrootCICD/cve_validator_patcher@v1
+      - uses: dennislee928/vuln-sentinel@v1
         with:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: run
           dry-run: "true"
-          visibility: public
           nvd-api-key: ${{ secrets.NVD_API_KEY }}
           vulners-api-key: ${{ secrets.VULNERS_API_KEY }}
           attackerkb-api-key: ${{ secrets.ATTACKERKB_API_KEY }}

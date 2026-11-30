@@ -21,15 +21,13 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version: stable
-      - uses: BabyGrootCICD/cve_validator_patcher@v1
+      - uses: dennislee928/vuln-sentinel@v1
         with:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: verify
           dry-run: "true"
-          visibility: public
-      - uses: BabyGrootCICD/cve_validator_patcher@v1
+      - uses: dennislee928/vuln-sentinel@v1
         with:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: archive
           dry-run: "true"
-          visibility: public
