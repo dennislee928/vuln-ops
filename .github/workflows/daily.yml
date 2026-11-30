@@ -26,6 +26,7 @@ jobs:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: run
           dry-run: "true"
+          visibility: public
           nvd-api-key: ${{ secrets.NVD_API_KEY }}
           vulners-api-key: ${{ secrets.VULNERS_API_KEY }}
           attackerkb-api-key: ${{ secrets.ATTACKERKB_API_KEY }}

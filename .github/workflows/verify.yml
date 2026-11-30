@@ -26,8 +26,10 @@ jobs:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: verify
           dry-run: "true"
+          visibility: public
       - uses: BabyGrootCICD/cve_validator_patcher@v1
         with:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: archive
           dry-run: "true"
+          visibility: public
