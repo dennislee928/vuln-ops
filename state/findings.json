@@ -285,7 +285,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.1.0 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Di-taxis:package-lock.json:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
@@ -317,8 +317,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Di-taxis:package-lock.json:npm:diff:GHSA-73rr-hh4g-fpgx": {
       "finding": {
@@ -2285,7 +2285,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.1.0 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
@@ -2317,8 +2317,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:esbuild:GHSA-67mh-4wv8-2f99": {
       "finding": {
@@ -10313,8 +10313,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 8,
-      "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 9,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-9f3f-wv7r-qc8r": {
       "finding": {
@@ -10346,8 +10346,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 11,
-      "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 12,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-cqhp-ggp7-58qj": {
       "finding": {
@@ -10378,8 +10378,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-hhpj-h56m-9f2p": {
       "finding": {
@@ -10410,8 +10410,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-jm57-r6vj-mwg9": {
       "finding": {
@@ -10442,8 +10442,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 5,
-      "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 6,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-jp25-wc3w-p9xp": {
       "finding": {
@@ -10474,8 +10474,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-qpgj-64qg-5m4r": {
       "finding": {
@@ -10506,8 +10506,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-wg4g-wm44-ch5j": {
       "finding": {
@@ -10539,8 +10539,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 11,
-      "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 12,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GO-2026-6165": {
       "finding": {
@@ -10572,8 +10572,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 11,
-      "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 12,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/stun:GHSA-34rh-wp3j-6cxc": {
       "finding": {
@@ -54530,7 +54530,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.1.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/grogu_desktop:pnpm-lock.yaml:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
@@ -54562,8 +54562,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/grogu_desktop:pnpm-lock.yaml:npm:esbuild:GHSA-67mh-4wv8-2f99": {
       "finding": {
@@ -57696,7 +57696,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.1.0 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
@@ -57728,8 +57728,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:electron:GHSA-2p8c-gr87-2676": {
       "finding": {
@@ -79597,7 +79597,7 @@
         "new_today": false
       },
       "day": "2026-12-04",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-04T01:21:18.648732065Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -79608,8 +79608,12 @@
         "body_hash": 5794272551450052004,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GHSA-pxq6-2prw-chj9": {
@@ -79630,7 +79634,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -79641,9 +79645,13 @@
         "body_hash": 5794272551450052004,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GHSA-rg2x-37c3-w2rh": {
       "finding": {
@@ -79663,7 +79671,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -79674,9 +79682,13 @@
         "body_hash": 5794272551450052004,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GHSA-vp62-88p7-qqf5": {
       "finding": {
@@ -79696,7 +79708,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -79707,9 +79719,13 @@
         "body_hash": 5794272551450052004,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GHSA-x86f-5xw2-fm2r": {
       "finding": {
@@ -79729,7 +79745,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -79740,9 +79756,13 @@
         "body_hash": 5794272551450052004,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GO-2025-3829": {
       "finding": {
@@ -79795,7 +79815,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -79806,9 +79826,13 @@
         "body_hash": 5794272551450052004,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GO-2026-4887": {
       "finding": {
@@ -79828,7 +79852,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -79839,9 +79863,13 @@
         "body_hash": 5794272551450052004,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GO-2026-5617": {
       "finding": {
@@ -79861,7 +79889,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -79872,9 +79900,13 @@
         "body_hash": 5794272551450052004,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GO-2026-5668": {
       "finding": {
@@ -79894,7 +79926,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -79905,9 +79937,13 @@
         "body_hash": 5794272551450052004,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GO-2026-5746": {
       "finding": {
@@ -79927,7 +79963,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -79938,9 +79974,13 @@
         "body_hash": 5794272551450052004,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/golang-jwt/jwt:GHSA-mh63-6h87-95cp": {
       "finding": {
@@ -87385,7 +87425,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
@@ -87417,7 +87457,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:decode-uri-component:GHSA-qr28-fpjm-wq7f": {
@@ -87865,7 +87905,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 3.4.17 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:dompurify:GHSA-6688-9rhm-gjv2": {
@@ -87897,7 +87937,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 3.4.17 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:dompurify:GHSA-c2j3-45gr-mqc4": {
@@ -87929,7 +87969,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 3.4.17 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:dompurify:GHSA-c6gr-qvv4-5v3f": {
@@ -87961,7 +88001,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 3.4.17 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:dompurify:GHSA-cg2g-xh64-v4q7": {
@@ -87993,7 +88033,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 3.4.17 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:dompurify:GHSA-cmwh-pvxp-8882": {
@@ -88025,7 +88065,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 3.4.17 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:dompurify:GHSA-hrxw-jjj6-2g2j": {
@@ -88057,7 +88097,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:dompurify:GHSA-mrv2-3pqr-j5jr": {
@@ -88089,7 +88129,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 3.4.17 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:dompurify:GHSA-qm7q-q8h9-jg8q": {
@@ -88121,7 +88161,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:dompurify:GHSA-vxr8-fq34-vvx9": {
@@ -88153,7 +88193,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 3.4.17 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:elliptic:GHSA-848j-6mx2-7j84": {
@@ -96523,8 +96563,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": null
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 7.1.0 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/HOMELAB:frontend/package-lock.json:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
       "finding": {
@@ -96555,8 +96595,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/HOMELAB:frontend/package-lock.json:npm:minimatch:GHSA-c859-jr93-m5j4": {
       "finding": {
@@ -107953,8 +107993,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/SIEP:frontend/package-lock.json:npm:flatted:GHSA-25h7-pfq9-p65f": {
       "finding": {
@@ -114617,8 +114657,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": null
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 7.1.0 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
       "finding": {
@@ -114649,8 +114689,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:glob:GHSA-3g3m-2fjr-6pw4": {
       "finding": {
@@ -116506,7 +116546,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.1.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
@@ -116538,8 +116578,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:deepmerge:GHSA-gcqx-w48m-w2h4": {
       "finding": {
@@ -120628,8 +120668,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-6m9p-4h64-m6vh": {
       "finding": {
@@ -120660,8 +120700,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-pxq6-2prw-chj9": {
       "finding": {
@@ -120693,8 +120733,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-rg2x-37c3-w2rh": {
       "finding": {
@@ -120726,8 +120766,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-vp62-88p7-qqf5": {
       "finding": {
@@ -120759,8 +120799,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-x86f-5xw2-fm2r": {
       "finding": {
@@ -120792,8 +120832,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2025-3829": {
       "finding": {
@@ -120825,8 +120865,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-4883": {
       "finding": {
@@ -120858,8 +120898,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-4887": {
       "finding": {
@@ -120891,8 +120931,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5617": {
       "finding": {
@@ -120924,8 +120964,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5668": {
       "finding": {
@@ -120957,8 +120997,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5746": {
       "finding": {
@@ -120990,8 +121030,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.13+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/golang-jwt/jwt:GHSA-mh63-6h87-95cp": {
       "finding": {
@@ -125861,8 +125901,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/jest-first:package-lock.json:npm:deepmerge:GHSA-gcqx-w48m-w2h4": {
       "finding": {
@@ -128015,8 +128055,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `2.carbon-trade-frontend/Frontend/yarn.lock`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/jest-test-templete:2.carbon-trade-frontend/Frontend/yarn.lock:npm:flatted:GHSA-25h7-pfq9-p65f": {
       "finding": {
@@ -134967,8 +135007,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `3.eth-smart-contract-frontend/eth-project/frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/jest-test-templete:3.eth-smart-contract-frontend/eth-project/frontend/package-lock.json:npm:decode-uri-component:GHSA-qr28-fpjm-wq7f": {
       "finding": {
@@ -140853,7 +140893,7 @@
         "new_today": false
       },
       "day": "2026-12-04",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-04T01:21:18.648732065Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -140864,8 +140904,12 @@
         "body_hash": 14622400319181227477,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 37,
+        "url": "https://github.com/Jest-Test-Team/jest-test-templete/pull/37",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/jest-test-templete:3.eth-smart-contract-frontend/eth-project/frontend/package-lock.json:npm:websocket-driver:GHSA-mp7j-qc5w-4988": {
@@ -141954,8 +141998,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `4.Stock-trade-simulation/nest-js-backen/cf-worker-backend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/jest-test-templete:4.Stock-trade-simulation/nest-js-backen/cf-worker-backend/package-lock.json:npm:esbuild:GHSA-67mh-4wv8-2f99": {
       "finding": {
@@ -146230,8 +146274,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `4.Stock-trade-simulation/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/jest-test-templete:4.Stock-trade-simulation/package-lock.json:npm:deepmerge:GHSA-gcqx-w48m-w2h4": {
       "finding": {
@@ -155351,7 +155395,7 @@
         "new_today": false
       },
       "day": "2026-12-04",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-04T01:21:18.648732065Z",
       "last_seen": "2026-12-04T01:21:18.648732065Z",
       "resolved_at": null,
@@ -155362,8 +155406,12 @@
         "body_hash": 14622400319181227477,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 37,
+        "url": "https://github.com/Jest-Test-Team/jest-test-templete/pull/37",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/jest-test-templete:5.S-HIS/KMU.HisOrder.MVC/wwwroot/lib/bootstrap-select-1.13.14/package-lock.json:npm:websocket-driver:GHSA-mp7j-qc5w-4988": {
@@ -157072,8 +157120,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/jest-test-templete:package-lock.json:npm:deepmerge:GHSA-gcqx-w48m-w2h4": {
       "finding": {
@@ -161526,7 +161574,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.1.0 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/mitake-dev-progress:package-lock.json:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
@@ -161558,8 +161606,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/mitake-dev-progress:package-lock.json:npm:glob:GHSA-3g3m-2fjr-6pw4": {
       "finding": {
@@ -164532,7 +164580,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.1.0 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
@@ -164564,8 +164612,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:defu:GHSA-737v-mqg7-c878": {
       "finding": {
@@ -174140,8 +174188,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 0.8.1 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-02T22_35_08_790Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 0.8.2 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-04T01_29_53_685Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:websocket-driver:GHSA-9g4r-f5gq-qjrr": {
       "finding": {
@@ -174172,8 +174220,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 0.8.1 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-02T22_35_08_790Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 0.8.2 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-04T01_29_53_685Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:websocket-driver:GHSA-c4gv-fww2-jp3r": {
       "finding": {
@@ -174204,8 +174252,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 0.8.1 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-02T22_35_08_790Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 0.8.2 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-04T01_29_53_685Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:websocket-driver:GHSA-j7r2-xppq-m353": {
       "finding": {
@@ -174236,8 +174284,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 0.8.2 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-04T01_29_53_685Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:websocket-driver:GHSA-v36f-rjg3-3v46": {
       "finding": {
@@ -174268,8 +174316,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 0.8.1 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-02T22_35_08_790Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 0.8.2 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-04T01_29_53_685Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:websocket-driver:GHSA-v674-7268-hvqh": {
       "finding": {
@@ -174300,8 +174348,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 0.8.1 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-02T22_35_08_790Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 0.8.2 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-04T01_29_53_685Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:ws:GHSA-37g9-w4hg-h9qr": {
       "finding": {
@@ -174872,7 +174920,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.1.0 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/remote-mcp-server:package-lock.json:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
@@ -174904,8 +174952,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/remote-mcp-server:package-lock.json:npm:defu:GHSA-737v-mqg7-c878": {
       "finding": {
@@ -186951,7 +186999,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.1.0 failed in `apps/web/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/those_forgotten:apps/web/package-lock.json:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
@@ -186983,8 +187031,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `apps/web/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/those_forgotten:apps/web/package-lock.json:npm:js-yaml:GHSA-2883-xcg3-v3hh": {
       "finding": {
@@ -198725,7 +198773,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.1.0 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:cross-spawn:GHSA-m6qr-m48x-3xhh": {
@@ -198757,8 +198805,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:flatted:GHSA-25h7-pfq9-p65f": {
       "finding": {
@@ -208467,8 +208515,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `.claude/skills/ai-sdk-ui/templates/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/AXIOM-Rule-SIEM-engine:.claude/skills/ai-sdk-ui/templates/package-lock.json:npm:esbuild:GHSA-g7r4-m6w7-qqqr": {
       "finding": {
@@ -211487,8 +211535,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `.claude/skills/cloudflare-mcp-server/templates/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/AXIOM-Rule-SIEM-engine:.claude/skills/cloudflare-mcp-server/templates/package-lock.json:npm:esbuild:GHSA-g7r4-m6w7-qqqr": {
       "finding": {
