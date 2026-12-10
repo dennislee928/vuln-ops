@@ -17796,7 +17796,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -17807,8 +17807,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/package-lock.json:npm:css-what:GHSA-4x64-245j-54h4": {
@@ -17828,7 +17832,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -17839,8 +17843,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/package-lock.json:npm:css-what:GHSA-9j36-46c5-8qff": {
@@ -17860,7 +17868,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -17871,8 +17879,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/package-lock.json:npm:decompress:GHSA-h39j-r5qq-r9mm": {
@@ -26342,7 +26354,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -26353,8 +26365,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/yarn.lock:npm:css-what:GHSA-4x64-245j-54h4": {
@@ -26374,7 +26390,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -26385,8 +26401,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/yarn.lock:npm:css-what:GHSA-9j36-46c5-8qff": {
@@ -26406,7 +26426,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -26417,8 +26437,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/yarn.lock:npm:deepmerge:GHSA-gcqx-w48m-w2h4": {
@@ -35419,7 +35443,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -35430,8 +35454,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/package-lock.json:npm:css-what:GHSA-4x64-245j-54h4": {
@@ -35451,7 +35479,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -35462,8 +35490,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/package-lock.json:npm:css-what:GHSA-9j36-46c5-8qff": {
@@ -35483,7 +35515,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -35494,8 +35526,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/package-lock.json:npm:decompress:GHSA-h39j-r5qq-r9mm": {
@@ -44993,7 +45029,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -45004,8 +45040,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/yarn.lock:npm:css-what:GHSA-4x64-245j-54h4": {
@@ -45025,7 +45065,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -45036,8 +45076,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/yarn.lock:npm:css-what:GHSA-9j36-46c5-8qff": {
@@ -45057,7 +45101,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -45068,8 +45112,12 @@
         "body_hash": 13018749933290393046,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/yarn.lock:npm:decompress:GHSA-h39j-r5qq-r9mm": {
@@ -93896,7 +93944,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-66ff-xgx4-vchm": {
@@ -93928,7 +93976,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-685m-2w69-288q": {
@@ -93960,7 +94008,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-75px-5xx7-5xc7": {
@@ -93992,7 +94040,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-85hq-9rm8-3w8q": {
@@ -94024,7 +94072,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-f38q-mgvj-vph7": {
@@ -94056,7 +94104,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-fx83-v9x8-x52w": {
@@ -94088,7 +94136,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-j3f2-48v5-ccww": {
@@ -94120,7 +94168,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-jggg-4jg4-v7c6": {
@@ -94152,7 +94200,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-jvwf-75h9-cwgg": {
@@ -94184,7 +94232,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-q6x5-8v7m-xcrf": {
@@ -94216,7 +94264,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-vr58-973w-rrxh": {
@@ -94248,7 +94296,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-wcpc-wj8m-hjx6": {
@@ -94280,7 +94328,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:protobufjs:GHSA-xq3m-2v4x-88gg": {
@@ -94312,7 +94360,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 7.6.5 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:proxy-addr:GHSA-jqcg-44mw-7w3h": {
@@ -118397,7 +118445,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:css-what:GHSA-4x64-245j-54h4": {
@@ -118429,7 +118477,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:css-what:GHSA-9j36-46c5-8qff": {
@@ -118461,7 +118509,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:glob:GHSA-3g3m-2fjr-6pw4": {
@@ -132155,7 +132203,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -132166,8 +132214,12 @@
         "body_hash": 4569148600401923669,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 180,
+        "url": "https://github.com/Jest-Test-Team/jest-test-templete/pull/180",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/jest-test-templete:2.carbon-trade-frontend/Frontend/yarn.lock:npm:css-what:GHSA-4x64-245j-54h4": {
@@ -132187,7 +132239,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -132198,8 +132250,12 @@
         "body_hash": 4569148600401923669,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 180,
+        "url": "https://github.com/Jest-Test-Team/jest-test-templete/pull/180",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/jest-test-templete:2.carbon-trade-frontend/Frontend/yarn.lock:npm:css-what:GHSA-9j36-46c5-8qff": {
@@ -132219,7 +132275,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -132230,8 +132286,12 @@
         "body_hash": 4569148600401923669,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 180,
+        "url": "https://github.com/Jest-Test-Team/jest-test-templete/pull/180",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/jest-test-templete:2.carbon-trade-frontend/Frontend/yarn.lock:npm:flatted:GHSA-25h7-pfq9-p65f": {
@@ -139316,7 +139376,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -139327,8 +139387,12 @@
         "body_hash": 4569148600401923669,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 180,
+        "url": "https://github.com/Jest-Test-Team/jest-test-templete/pull/180",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/jest-test-templete:3.eth-smart-contract-frontend/eth-project/frontend/package-lock.json:npm:css-what:GHSA-4x64-245j-54h4": {
@@ -139348,7 +139412,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -139359,8 +139423,12 @@
         "body_hash": 4569148600401923669,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 180,
+        "url": "https://github.com/Jest-Test-Team/jest-test-templete/pull/180",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/jest-test-templete:3.eth-smart-contract-frontend/eth-project/frontend/package-lock.json:npm:css-what:GHSA-9j36-46c5-8qff": {
@@ -139380,7 +139448,7 @@
         "new_today": false
       },
       "day": "2026-12-10",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-10T08:59:31.626463461Z",
       "last_seen": "2026-12-10T08:59:31.626463461Z",
       "resolved_at": null,
@@ -139391,8 +139459,12 @@
         "body_hash": 4569148600401923669,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 180,
+        "url": "https://github.com/Jest-Test-Team/jest-test-templete/pull/180",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/jest-test-templete:3.eth-smart-contract-frontend/eth-project/frontend/package-lock.json:npm:decode-uri-component:GHSA-qr28-fpjm-wq7f": {
@@ -177798,8 +177870,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.0 failed in `src/lab-contexteng-main/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-10T09_09_45_144Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/lab-contexteng-main/package-lock.json:npm:css-what:GHSA-4x64-245j-54h4": {
       "finding": {
@@ -177830,8 +177902,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.0 failed in `src/lab-contexteng-main/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-10T09_09_45_144Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/lab-contexteng-main/package-lock.json:npm:css-what:GHSA-9j36-46c5-8qff": {
       "finding": {
@@ -177862,8 +177934,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.0 failed in `src/lab-contexteng-main/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-10T09_09_45_144Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/lab-contexteng-main/package-lock.json:npm:fast-uri:GHSA-333x-w4r6-6crp": {
       "finding": {
@@ -179172,8 +179244,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-10T09_09_45_997Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:elliptic:GHSA-848j-6mx2-7j84": {
       "finding": {
