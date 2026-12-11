@@ -6805,8 +6805,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GHSA-qxp5-gwg8-xv66": {
       "finding": {
@@ -6838,8 +6838,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GHSA-vvgc-356p-c3xw": {
       "finding": {
@@ -6871,8 +6871,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2024-3333": {
       "finding": {
@@ -6904,8 +6904,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2025-3503": {
       "finding": {
@@ -6937,8 +6937,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2025-3595": {
       "finding": {
@@ -6970,8 +6970,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-4440": {
       "finding": {
@@ -7003,8 +7003,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-4441": {
       "finding": {
@@ -7035,8 +7035,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-4918": {
       "finding": {
@@ -7068,8 +7068,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-5025": {
       "finding": {
@@ -7100,8 +7100,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-5026": {
       "finding": {
@@ -7132,8 +7132,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-5027": {
       "finding": {
@@ -7164,8 +7164,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-5028": {
       "finding": {
@@ -7197,8 +7197,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-5029": {
       "finding": {
@@ -7229,8 +7229,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-5030": {
       "finding": {
@@ -7261,8 +7261,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-5942": {
       "finding": {
@@ -7294,8 +7294,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-6603": {
       "finding": {
@@ -7327,8 +7327,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-6610": {
       "finding": {
@@ -7360,8 +7360,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-6611": {
       "finding": {
@@ -7393,8 +7393,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-6612": {
       "finding": {
@@ -7426,8 +7426,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-6617": {
       "finding": {
@@ -7459,8 +7459,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-6860": {
       "finding": {
@@ -7491,8 +7491,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-6866": {
       "finding": {
@@ -7523,8 +7523,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.62.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-7051": {
       "finding": {
@@ -7555,8 +7555,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/net:GO-2026-7052": {
       "finding": {
@@ -7587,8 +7587,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/api-gateway/go.mod`: go get golang.org/x/net@v0.64.0: go: google.golang.org/genproto/googleapis/rpc@v0.0.0-20240509183442-62759503fca3: invalid version: unknown revision 62759503fca3\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/api-gateway/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
       "finding": {
@@ -10505,7 +10505,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -10516,8 +10516,12 @@
         "body_hash": 15039739207849274015,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 11,
+        "url": "https://github.com/BabyGrootCICD/PulseGrid-AegisLink/pull/11",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/mqtt-broker/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -10537,7 +10541,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -10548,8 +10552,12 @@
         "body_hash": 15039739207849274015,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 11,
+        "url": "https://github.com/BabyGrootCICD/PulseGrid-AegisLink/pull/11",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/mqtt-broker/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -10752,7 +10760,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 11,
+      "fix_attempts": 12,
       "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-9f3f-wv7r-qc8r": {
@@ -10785,7 +10793,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 14,
+      "fix_attempts": 15,
       "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-cqhp-ggp7-58qj": {
@@ -10818,7 +10826,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-hhpj-h56m-9f2p": {
@@ -10851,7 +10859,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-jm57-r6vj-mwg9": {
@@ -10884,7 +10892,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 8,
+      "fix_attempts": 9,
       "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-jp25-wc3w-p9xp": {
@@ -10917,7 +10925,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-qpgj-64qg-5m4r": {
@@ -10950,7 +10958,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-wg4g-wm44-ch5j": {
@@ -10983,7 +10991,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 14,
+      "fix_attempts": 15,
       "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GO-2026-6165": {
@@ -11016,7 +11024,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 14,
+      "fix_attempts": 15,
       "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GO-2026-7040": {
@@ -11049,8 +11057,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GO-2026-7056": {
       "finding": {
@@ -11082,8 +11090,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GO-2026-7057": {
       "finding": {
@@ -11115,8 +11123,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GO-2026-7066": {
       "finding": {
@@ -11148,8 +11156,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GO-2026-7068": {
       "finding": {
@@ -11181,8 +11189,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GO-2026-7069": {
       "finding": {
@@ -11214,8 +11222,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v3.1.14 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.14: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/stun:GHSA-34rh-wp3j-6cxc": {
       "finding": {
@@ -12627,8 +12635,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GHSA-qxp5-gwg8-xv66": {
       "finding": {
@@ -12660,8 +12668,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GHSA-vvgc-356p-c3xw": {
       "finding": {
@@ -12693,8 +12701,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2024-3333": {
       "finding": {
@@ -12726,8 +12734,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2025-3503": {
       "finding": {
@@ -12759,8 +12767,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2025-3595": {
       "finding": {
@@ -12792,8 +12800,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-4440": {
       "finding": {
@@ -12825,8 +12833,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-4441": {
       "finding": {
@@ -12857,8 +12865,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-4918": {
       "finding": {
@@ -12890,8 +12898,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-5025": {
       "finding": {
@@ -12922,8 +12930,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-5026": {
       "finding": {
@@ -12954,8 +12962,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-5027": {
       "finding": {
@@ -12986,8 +12994,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-5028": {
       "finding": {
@@ -13019,8 +13027,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-5029": {
       "finding": {
@@ -13051,8 +13059,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-5030": {
       "finding": {
@@ -13083,8 +13091,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-5942": {
       "finding": {
@@ -13116,8 +13124,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-6603": {
       "finding": {
@@ -13149,8 +13157,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-6610": {
       "finding": {
@@ -13182,8 +13190,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-6611": {
       "finding": {
@@ -13215,8 +13223,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-6612": {
       "finding": {
@@ -13248,8 +13256,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-6617": {
       "finding": {
@@ -13281,8 +13289,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-6860": {
       "finding": {
@@ -13313,8 +13321,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-6866": {
       "finding": {
@@ -13345,8 +13353,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.62.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-7051": {
       "finding": {
@@ -13377,8 +13385,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/net:GO-2026-7052": {
       "finding": {
@@ -13409,8 +13417,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v0.64.0 failed in `apps/sfu-server/go.mod`: go get golang.org/x/net@v0.64.0: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
       "finding": {
@@ -16374,7 +16382,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -16385,8 +16393,12 @@
         "body_hash": 10417962336877508321,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/api-server/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -16406,7 +16418,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -16417,8 +16429,12 @@
         "body_hash": 10417962336877508321,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/api-server/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -55932,7 +55948,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -55943,8 +55959,12 @@
         "body_hash": 3993129484366300479,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/BabyGrootCICD/codex-claude_local_config/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/codex-claude_local_config:Backend/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -55964,7 +55984,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -55975,8 +55995,12 @@
         "body_hash": 3993129484366300479,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/BabyGrootCICD/codex-claude_local_config/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/codex-claude_local_config:Backend/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -64471,7 +64495,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:github.com/klauspost/compress:GHSA-fpmh-frq8-7rj8": {
@@ -64504,7 +64528,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
@@ -64537,7 +64561,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
@@ -64570,7 +64594,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -65884,7 +65908,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GHSA-qxp5-gwg8-xv66": {
@@ -65917,7 +65941,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GHSA-vvgc-356p-c3xw": {
@@ -65950,7 +65974,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2024-3333": {
@@ -65983,7 +66007,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2025-3503": {
@@ -66016,7 +66040,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2025-3595": {
@@ -66049,7 +66073,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-4440": {
@@ -66082,7 +66106,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-4441": {
@@ -66114,7 +66138,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-4918": {
@@ -66147,7 +66171,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-5025": {
@@ -66179,7 +66203,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-5026": {
@@ -66211,7 +66235,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-5027": {
@@ -66243,7 +66267,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-5028": {
@@ -66276,7 +66300,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-5029": {
@@ -66308,7 +66332,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-5030": {
@@ -66340,7 +66364,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-5942": {
@@ -66373,7 +66397,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-6603": {
@@ -66406,7 +66430,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-6610": {
@@ -66439,7 +66463,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-6611": {
@@ -66472,7 +66496,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-6612": {
@@ -66505,7 +66529,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-6617": {
@@ -66538,7 +66562,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-6860": {
@@ -66570,7 +66594,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-6866": {
@@ -66602,7 +66626,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/identity-access-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-7051": {
@@ -66634,7 +66658,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -66666,7 +66690,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/identity-access-service/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -66795,7 +66819,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:github.com/klauspost/compress:GHSA-fpmh-frq8-7rj8": {
@@ -66828,7 +66852,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
@@ -66861,7 +66885,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
@@ -66894,7 +66918,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -68208,7 +68232,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GHSA-qxp5-gwg8-xv66": {
@@ -68241,7 +68265,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GHSA-vvgc-356p-c3xw": {
@@ -68274,7 +68298,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2024-3333": {
@@ -68307,7 +68331,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2025-3503": {
@@ -68340,7 +68364,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2025-3595": {
@@ -68373,7 +68397,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-4440": {
@@ -68406,7 +68430,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-4441": {
@@ -68438,7 +68462,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-4918": {
@@ -68471,7 +68495,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-5025": {
@@ -68503,7 +68527,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-5026": {
@@ -68535,7 +68559,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-5027": {
@@ -68567,7 +68591,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-5028": {
@@ -68600,7 +68624,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-5029": {
@@ -68632,7 +68656,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-5030": {
@@ -68664,7 +68688,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-5942": {
@@ -68697,7 +68721,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-6603": {
@@ -68730,7 +68754,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-6610": {
@@ -68763,7 +68787,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-6611": {
@@ -68796,7 +68820,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-6612": {
@@ -68829,7 +68853,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-6617": {
@@ -68862,7 +68886,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-6860": {
@@ -68894,7 +68918,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-6866": {
@@ -68926,7 +68950,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/lab-transfer-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-7051": {
@@ -68958,7 +68982,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -68990,7 +69014,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/lab-transfer-service/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -69119,7 +69143,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:github.com/klauspost/compress:GHSA-fpmh-frq8-7rj8": {
@@ -69152,7 +69176,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
@@ -69185,7 +69209,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
@@ -69218,7 +69242,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -70532,7 +70556,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GHSA-qxp5-gwg8-xv66": {
@@ -70565,7 +70589,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GHSA-vvgc-356p-c3xw": {
@@ -70598,7 +70622,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2024-3333": {
@@ -70631,7 +70655,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2025-3503": {
@@ -70664,7 +70688,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2025-3595": {
@@ -70697,7 +70721,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-4440": {
@@ -70730,7 +70754,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-4441": {
@@ -70762,7 +70786,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-4918": {
@@ -70795,7 +70819,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-5025": {
@@ -70827,7 +70851,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-5026": {
@@ -70859,7 +70883,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-5027": {
@@ -70891,7 +70915,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-5028": {
@@ -70924,7 +70948,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-5029": {
@@ -70956,7 +70980,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-5030": {
@@ -70988,7 +71012,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-5942": {
@@ -71021,7 +71045,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-6603": {
@@ -71054,7 +71078,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-6610": {
@@ -71087,7 +71111,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-6611": {
@@ -71120,7 +71144,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-6612": {
@@ -71153,7 +71177,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-6617": {
@@ -71186,7 +71210,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-6860": {
@@ -71218,7 +71242,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-6866": {
@@ -71250,7 +71274,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/order-clinical-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-7051": {
@@ -71282,7 +71306,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -71314,7 +71338,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/order-clinical-service/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -71443,7 +71467,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:github.com/klauspost/compress:GHSA-fpmh-frq8-7rj8": {
@@ -71476,7 +71500,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
@@ -71509,7 +71533,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
@@ -71542,7 +71566,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -72856,7 +72880,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GHSA-qxp5-gwg8-xv66": {
@@ -72889,7 +72913,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GHSA-vvgc-356p-c3xw": {
@@ -72922,7 +72946,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2024-3333": {
@@ -72955,7 +72979,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2025-3503": {
@@ -72988,7 +73012,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2025-3595": {
@@ -73021,7 +73045,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-4440": {
@@ -73054,7 +73078,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-4441": {
@@ -73086,7 +73110,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-4918": {
@@ -73119,7 +73143,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-5025": {
@@ -73151,7 +73175,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-5026": {
@@ -73183,7 +73207,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-5027": {
@@ -73215,7 +73239,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-5028": {
@@ -73248,7 +73272,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-5029": {
@@ -73280,7 +73304,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-5030": {
@@ -73312,7 +73336,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-5942": {
@@ -73345,7 +73369,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-6603": {
@@ -73378,7 +73402,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-6610": {
@@ -73411,7 +73435,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-6611": {
@@ -73444,7 +73468,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-6612": {
@@ -73477,7 +73501,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-6617": {
@@ -73510,7 +73534,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-6860": {
@@ -73542,7 +73566,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-6866": {
@@ -73574,7 +73598,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/patient-chart-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-7051": {
@@ -73606,7 +73630,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -73638,7 +73662,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/patient-chart-service/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -73767,7 +73791,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:github.com/klauspost/compress:GHSA-fpmh-frq8-7rj8": {
@@ -73800,7 +73824,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
@@ -73833,7 +73857,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
@@ -73866,7 +73890,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v1.20.2 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -75180,7 +75204,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GHSA-qxp5-gwg8-xv66": {
@@ -75213,7 +75237,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GHSA-vvgc-356p-c3xw": {
@@ -75246,7 +75270,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2024-3333": {
@@ -75279,7 +75303,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2025-3503": {
@@ -75312,7 +75336,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2025-3595": {
@@ -75345,7 +75369,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-4440": {
@@ -75378,7 +75402,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-4441": {
@@ -75410,7 +75434,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-4918": {
@@ -75443,7 +75467,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-5025": {
@@ -75475,7 +75499,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-5026": {
@@ -75507,7 +75531,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-5027": {
@@ -75539,7 +75563,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-5028": {
@@ -75572,7 +75596,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-5029": {
@@ -75604,7 +75628,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-5030": {
@@ -75636,7 +75660,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-5942": {
@@ -75669,7 +75693,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-6603": {
@@ -75702,7 +75726,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-6610": {
@@ -75735,7 +75759,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-6611": {
@@ -75768,7 +75792,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-6612": {
@@ -75801,7 +75825,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-6617": {
@@ -75834,7 +75858,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-6860": {
@@ -75866,7 +75890,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-6866": {
@@ -75898,7 +75922,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v0.62.0 failed in `services/go/sync-gateway-service/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-7051": {
@@ -75930,7 +75954,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -75962,7 +75986,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/go/sync-gateway-service/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -80622,7 +80646,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -80633,8 +80657,12 @@
         "body_hash": 15013971419059325220,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/02-digital-rebound/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/02-digital-rebound:src/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -80654,7 +80682,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -80665,8 +80693,12 @@
         "body_hash": 15013971419059325220,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/02-digital-rebound/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/02-digital-rebound:src/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -83486,8 +83518,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/golang-jwt/jwt:GHSA-mh63-6h87-95cp": {
       "finding": {
@@ -85176,7 +85208,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -85187,8 +85219,12 @@
         "body_hash": 17337345884350908162,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -85208,7 +85244,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -85219,8 +85255,12 @@
         "body_hash": 17337345884350908162,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:golang.org/x/text:GO-2026-5970": {
@@ -97868,8 +97908,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v1.20.2 failed in `backend/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis:backend/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -97975,8 +98015,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v1.20.2 failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis:go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
       "finding": {
@@ -100269,7 +100309,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -100280,8 +100320,12 @@
         "body_hash": 15765575970641006900,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 15,
+        "url": "https://github.com/Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis/pull/15",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis:go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -100301,7 +100345,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -100312,8 +100356,12 @@
         "body_hash": 15765575970641006900,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 15,
+        "url": "https://github.com/Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis/pull/15",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Devloh-Artificial-intelligence-ESG-analysis:go.mod:Go:golang.org/x/text:GO-2026-5970": {
@@ -100866,8 +100914,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v1.20.2 failed in `house-edge-sniper/go-coordinator/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/On-chain-Casino-Arb-Bot-:house-edge-sniper/go-coordinator/go.mod:Go:github.com/klauspost/compress:GO-2026-6865": {
       "finding": {
@@ -103388,7 +103436,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -103399,8 +103447,12 @@
         "body_hash": 7968630488249456545,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/On-chain-Casino-Arb-Bot-/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/On-chain-Casino-Arb-Bot-:house-edge-sniper/go-coordinator/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -103420,7 +103472,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -103431,8 +103483,12 @@
         "body_hash": 7968630488249456545,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/On-chain-Casino-Arb-Bot-/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/On-chain-Casino-Arb-Bot-:house-edge-sniper/go-coordinator/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -111473,7 +111529,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -111484,8 +111540,12 @@
         "body_hash": 10246028609058617386,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 49,
+        "url": "https://github.com/Jest-Test-Team/SIEP/pull/49",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/SIEP:backend/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -111505,7 +111565,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -111516,8 +111576,12 @@
         "body_hash": 10246028609058617386,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 49,
+        "url": "https://github.com/Jest-Test-Team/SIEP/pull/49",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/SIEP:backend/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -126134,8 +126198,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-6m9p-4h64-m6vh": {
       "finding": {
@@ -126167,8 +126231,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-pxq6-2prw-chj9": {
       "finding": {
@@ -126200,8 +126264,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-rg2x-37c3-w2rh": {
       "finding": {
@@ -126233,8 +126297,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-vp62-88p7-qqf5": {
       "finding": {
@@ -126266,8 +126330,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-x86f-5xw2-fm2r": {
       "finding": {
@@ -126299,8 +126363,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2025-3829": {
       "finding": {
@@ -126332,8 +126396,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-4883": {
       "finding": {
@@ -126365,8 +126429,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-4887": {
       "finding": {
@@ -126398,8 +126462,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5617": {
       "finding": {
@@ -126431,8 +126495,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5668": {
       "finding": {
@@ -126464,8 +126528,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5746": {
       "finding": {
@@ -126497,8 +126561,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-7067": {
       "finding": {
@@ -126530,8 +126594,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/golang-jwt/jwt:GHSA-mh63-6h87-95cp": {
       "finding": {
@@ -128091,7 +128155,7 @@
         "new_today": false
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T02:52:12.967183470Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -128102,9 +128166,13 @@
         "body_hash": 7749318724695992414,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v0.62.0 failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:golang.org/x/net:GO-2026-5942": {
       "finding": {
@@ -128417,7 +128485,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -128428,8 +128496,12 @@
         "body_hash": 7749318724695992414,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -128449,7 +128521,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -128460,8 +128532,12 @@
         "body_hash": 7749318724695992414,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:golang.org/x/text:GO-2026-5970": {
@@ -128554,7 +128630,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -128565,9 +128641,13 @@
         "body_hash": 16956482233764914091,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v5.4.0 failed in `services/gateway/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/gateway/go.mod:Go:github.com/go-chi/chi/v5:GHSA-vrw8-fxc6-2r93": {
       "finding": {
@@ -128587,7 +128667,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -128598,9 +128678,13 @@
         "body_hash": 16956482233764914091,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v5.4.0 failed in `services/gateway/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/gateway/go.mod:Go:github.com/go-chi/chi/v5:GO-2026-5775": {
       "finding": {
@@ -128620,7 +128704,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -128631,9 +128715,13 @@
         "body_hash": 16956482233764914091,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v5.4.0 failed in `services/gateway/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/gateway/go.mod:Go:github.com/go-chi/chi/v5:GO-2026-5777": {
       "finding": {
@@ -128653,7 +128741,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -128664,9 +128752,13 @@
         "body_hash": 16956482233764914091,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v5.4.0 failed in `services/gateway/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/gateway/go.mod:Go:github.com/go-chi/chi/v5:GO-2026-6824": {
       "finding": {
@@ -128686,7 +128778,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -128697,8 +128789,12 @@
         "body_hash": 16956482233764914091,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/gateway/go.mod:Go:github.com/gorilla/websocket:GO-2026-6278": {
@@ -130763,7 +130859,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -130774,8 +130870,12 @@
         "body_hash": 7749318724695992414,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/gateway/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -130795,7 +130895,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -130806,8 +130906,12 @@
         "body_hash": 7749318724695992414,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 73,
+        "url": "https://github.com/Jest-Test-Team/inclusive-ai-trust-gateway/pull/73",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/gateway/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -167052,7 +167156,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -167063,8 +167167,12 @@
         "body_hash": 13068924011920430961,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 11,
+        "url": "https://github.com/Jest-Test-Team/kaspersky-cloud-integration/pull/11",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/kaspersky-cloud-integration:backend/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -167084,7 +167192,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -167095,8 +167203,12 @@
         "body_hash": 13068924011920430961,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 11,
+        "url": "https://github.com/Jest-Test-Team/kaspersky-cloud-integration/pull/11",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/kaspersky-cloud-integration:backend/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -179288,7 +179400,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -179299,8 +179411,12 @@
         "body_hash": 7783206810915598,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 182,
+        "url": "https://github.com/Jest-Test-Team/redis-lab/pull/182",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/redis-lab:apps/gateway/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -179320,7 +179436,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -179331,8 +179447,12 @@
         "body_hash": 7783206810915598,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 182,
+        "url": "https://github.com/Jest-Test-Team/redis-lab/pull/182",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/redis-lab:apps/identity/Cargo.lock:crates.io:pin-utils:RUSTSEC-2026-0441": {
@@ -188463,8 +188583,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v1.20.2 failed in `smartcity-backend/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/shipeng-backend-api-multi-tanent-:smartcity-backend/go.mod:Go:github.com/klauspost/compress:GO-2026-5841": {
       "finding": {
@@ -190636,7 +190756,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -190647,8 +190767,12 @@
         "body_hash": 11416554327602549511,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/shipeng-backend-api-multi-tanent-/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/shipeng-backend-api-multi-tanent-:smartcity-backend/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -190668,7 +190792,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -190679,8 +190803,12 @@
         "body_hash": 11416554327602549511,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/shipeng-backend-api-multi-tanent-/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/shipeng-backend-api-multi-tanent-:smartcity-backend/go.mod:Go:golang.org/x/oauth2:GHSA-6v2p-p543-phr9": {
@@ -193795,7 +193923,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -193806,8 +193934,12 @@
         "body_hash": 6198177429572909113,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 4,
+        "url": "https://github.com/Jest-Test-Team/software-poe/pull/4",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/software-poe:services/gateway-api/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -193827,7 +193959,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -193838,8 +193970,12 @@
         "body_hash": 6198177429572909113,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 4,
+        "url": "https://github.com/Jest-Test-Team/software-poe/pull/4",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/software-poe:services/gateway-api/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -200427,7 +200563,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -200438,8 +200574,12 @@
         "body_hash": 1381596587632400400,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -200459,7 +200599,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -200470,8 +200610,12 @@
         "body_hash": 1381596587632400400,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:services/api-go/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
@@ -206418,7 +206562,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -206429,8 +206573,12 @@
         "body_hash": 5809390329853654057,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:backend/go.mod:Go:golang.org/x/net:GO-2026-7052": {
@@ -206450,7 +206598,7 @@
         "new_today": false
       },
       "day": "2026-12-11",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-11T06:04:19.243961494Z",
       "last_seen": "2026-12-11T06:04:19.243961494Z",
       "resolved_at": null,
@@ -206461,8 +206609,12 @@
         "body_hash": 5809390329853654057,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:backend/go.mod:Go:golang.org/x/sys:GO-2026-5024": {
