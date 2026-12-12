@@ -200822,8 +200822,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v1.47.0 failed in `go/invest-eval/anthropic/go.mod`: go get go.opentelemetry.io/otel@v1.47.0: go: github.com/Jest-Test-Team/web3.0-sec/go/invest-eval@v0.1.0: reading github.com/Jest-Test-Team/web3.0-sec/go/invest-eval/go.mod at revision go/invest-eval/v0.1.0: unknown revision go/invest-eval/v0.1.0\n"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:ansi-regex:GHSA-93q8-gq69-wqmw": {
       "finding": {
@@ -200855,7 +200855,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:css-what:GHSA-2xp8-p559-r942": {
       "finding": {
@@ -200874,7 +200874,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -200885,8 +200885,12 @@
         "body_hash": 13284612267553464795,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:css-what:GHSA-4x64-245j-54h4": {
@@ -200906,7 +200910,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -200917,8 +200921,12 @@
         "body_hash": 13284612267553464795,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:css-what:GHSA-9j36-46c5-8qff": {
@@ -200938,7 +200946,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -200949,8 +200957,12 @@
         "body_hash": 13284612267553464795,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:extend:GHSA-qrmc-fj45-qfc2": {
@@ -200983,7 +200995,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:flatted:GHSA-rf6f-7fwh-wjgh": {
       "finding": {
@@ -201015,7 +201027,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:glob:GHSA-3g3m-2fjr-6pw4": {
       "finding": {
@@ -201034,7 +201046,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -201045,8 +201057,12 @@
         "body_hash": 2472466624804335688,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:glob:GHSA-c6wh-w8c3-cv3g": {
@@ -201066,7 +201082,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -201077,8 +201093,12 @@
         "body_hash": 2472466624804335688,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:json-schema:GHSA-896r-f27r-55mw": {
@@ -201111,7 +201131,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:lodash.merge:GHSA-h726-x36v-rx45": {
       "finding": {
@@ -201141,7 +201161,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:lodash:GHSA-f23m-r3pf-42rh": {
       "finding": {
@@ -201192,7 +201212,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -201203,8 +201223,12 @@
         "body_hash": 1190645933768532915,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:minimatch:GHSA-g3hv-75wg-m249": {
@@ -201224,7 +201248,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -201235,8 +201259,12 @@
         "body_hash": 1190645933768532915,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:nanoid:GHSA-2v37-7h3g-55p8": {
@@ -201269,7 +201297,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:picomatch:GHSA-3v7f-55p6-f55p": {
       "finding": {
@@ -201301,7 +201329,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:picomatch:GHSA-c2c7-rcm5-vvqj": {
       "finding": {
@@ -201333,7 +201361,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:qs:GHSA-6pq8-jhm2-2vcw": {
       "finding": {
@@ -201352,7 +201380,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -201363,8 +201391,12 @@
         "body_hash": 10537624670008883643,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:stream-json:GHSA-528h-pc64-c93x": {
@@ -201384,7 +201416,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -201395,8 +201427,12 @@
         "body_hash": 6212528418131445098,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:stream-json:GHSA-hqr4-qq8f-hg3x": {
@@ -201416,7 +201452,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -201427,8 +201463,12 @@
         "body_hash": 6212528418131445098,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:stream-json:GHSA-mjw6-4jj6-33hc": {
@@ -201448,7 +201488,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -201459,8 +201499,12 @@
         "body_hash": 6212528418131445098,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:tmp:GHSA-7c78-jf6q-g5cm": {
@@ -201493,7 +201537,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:uuid:GHSA-w5hq-g745-h8pq": {
       "finding": {
@@ -201526,7 +201570,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:zod:GHSA-mrhx-c7xc-m3w5": {
       "finding": {
@@ -201545,7 +201589,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:46:49.724221801Z",
       "last_seen": "2026-12-12T01:46:49.724221801Z",
       "resolved_at": null,
@@ -201556,8 +201600,12 @@
         "body_hash": 8672331072939460474,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-3h9f-r86x-qvjx": {
