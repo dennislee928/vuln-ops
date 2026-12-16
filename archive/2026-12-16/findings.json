@@ -1,0 +1,130 @@
+[
+  {
+    "finding": {
+      "repo": "Jest-Test-Team/next-js-project",
+      "file": "stable-aqi-app/package-lock.json",
+      "ecosystem": "npm",
+      "package": "semver",
+      "version": "7.8.5",
+      "vuln_id": "GHSA-rfgr-cjwv-66j6",
+      "aliases": [
+        "CVE-2026-137201"
+      ],
+      "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "severity": "MEDIUM",
+      "fixed": "7.8.6",
+      "new_today": true
+    },
+    "day": "2026-12-16",
+    "status": "resolved",
+    "first_seen": "2026-12-16T12:08:28.314044338Z",
+    "last_seen": "2026-12-16T12:08:28.314044338Z",
+    "resolved_at": "2026-12-16T12:33:23.193036972Z",
+    "issue": {
+      "repo": "Jest-Test-Team/next-js-project",
+      "number": 31,
+      "url": "https://github.com/Jest-Test-Team/next-js-project/issues/31",
+      "body_hash": 11036418493538979343,
+      "open": false
+    },
+    "pr": null,
+    "fix_attempts": 1,
+    "note": "Automatic upgrade to 7.8.6 failed in `stable-aqi-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+  },
+  {
+    "finding": {
+      "repo": "Jest-Test-Team/nuclear-safety-pathology-observatory",
+      "file": "infra/pulumi/package-lock.json",
+      "ecosystem": "npm",
+      "package": "semver",
+      "version": "7.8.5",
+      "vuln_id": "GHSA-rfgr-cjwv-66j6",
+      "aliases": [
+        "CVE-2026-137201"
+      ],
+      "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "severity": "MEDIUM",
+      "fixed": "7.8.6",
+      "new_today": true
+    },
+    "day": "2026-12-16",
+    "status": "resolved",
+    "first_seen": "2026-12-16T12:08:28.314044338Z",
+    "last_seen": "2026-12-16T12:08:28.314044338Z",
+    "resolved_at": "2026-12-16T12:33:23.193036972Z",
+    "issue": {
+      "repo": "Jest-Test-Team/nuclear-safety-pathology-observatory",
+      "number": 22,
+      "url": "https://github.com/Jest-Test-Team/nuclear-safety-pathology-observatory/issues/22",
+      "body_hash": 1328971887360958617,
+      "open": false
+    },
+    "pr": null,
+    "fix_attempts": 1,
+    "note": "Automatic upgrade to 7.8.6 failed in `infra/pulumi/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+  },
+  {
+    "finding": {
+      "repo": "Twister5-com-tw-Dev-dep/CISSP-Mindset",
+      "file": "package-lock.json",
+      "ecosystem": "npm",
+      "package": "semver",
+      "version": "7.7.2",
+      "vuln_id": "GHSA-rfgr-cjwv-66j6",
+      "aliases": [
+        "CVE-2026-137201"
+      ],
+      "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "severity": "MEDIUM",
+      "fixed": "7.8.6",
+      "new_today": true
+    },
+    "day": "2026-12-16",
+    "status": "resolved",
+    "first_seen": "2026-12-16T12:08:28.314044338Z",
+    "last_seen": "2026-12-16T12:08:28.314044338Z",
+    "resolved_at": "2026-12-16T12:33:23.193036972Z",
+    "issue": {
+      "repo": "Twister5-com-tw-Dev-dep/CISSP-Mindset",
+      "number": 40,
+      "url": "https://github.com/Twister5-com-tw-Dev-dep/CISSP-Mindset/issues/40",
+      "body_hash": 13846777279482140502,
+      "open": false
+    },
+    "pr": null,
+    "fix_attempts": 0,
+    "note": null
+  },
+  {
+    "finding": {
+      "repo": "cyber-security-dev-dep-mitake-com-tw/pbx_ivr",
+      "file": "web/package-lock.json",
+      "ecosystem": "npm",
+      "package": "semver",
+      "version": "6.3.1",
+      "vuln_id": "GHSA-rfgr-cjwv-66j6",
+      "aliases": [
+        "CVE-2026-137201"
+      ],
+      "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "severity": "MEDIUM",
+      "fixed": "6.3.2",
+      "new_today": true
+    },
+    "day": "2026-12-16",
+    "status": "resolved",
+    "first_seen": "2026-12-16T12:08:28.314044338Z",
+    "last_seen": "2026-12-16T12:08:28.314044338Z",
+    "resolved_at": "2026-12-16T12:33:23.193036972Z",
+    "issue": {
+      "repo": "cyber-security-dev-dep-mitake-com-tw/pbx_ivr",
+      "number": 5,
+      "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/pbx_ivr/issues/5",
+      "body_hash": 2478072011802605150,
+      "open": false
+    },
+    "pr": null,
+    "fix_attempts": 0,
+    "note": null
+  }
+]
