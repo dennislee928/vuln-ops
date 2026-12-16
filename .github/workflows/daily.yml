@@ -1,14 +1,11 @@
-# Daily: collect intel → scan every repo → open tickets → fix PRs → verify → archive.
+# Daily: collect intel → scan every repo → report. Report-only (dry run):
+# a personal token must never write to GitHub. Issues and fix PRs come only
+# from vuln-sentinel-fix-bot[bot] (dennislee928/vuln-sentinel fix-bot.yml).
 name: vuln-sentinel daily
 on:
   schedule:
     - cron: "0 1 * * *"
   workflow_dispatch:
-    inputs:
-      dry-run:
-        description: Report only
-        type: boolean
-        default: false
 permissions:
   contents: write
   issues: write
@@ -24,11 +21,11 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version: stable
-      - uses: BabyGrootCICD/cve_validator_patcher@v1
+      - uses: dennislee928/vuln-sentinel@v1
         with:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: run
-          dry-run: ${{ inputs.dry-run || 'false' }}
+          dry-run: "true"
           nvd-api-key: ${{ secrets.NVD_API_KEY }}
           vulners-api-key: ${{ secrets.VULNERS_API_KEY }}
           attackerkb-api-key: ${{ secrets.ATTACKERKB_API_KEY }}
