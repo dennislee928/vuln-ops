@@ -203727,7 +203727,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -203738,9 +203738,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-5hgc-2vfp-mqvc": {
       "finding": {
@@ -203761,7 +203765,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -203772,9 +203776,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-6w2r-r2m5-xq5w": {
       "finding": {
@@ -203795,7 +203803,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -203806,9 +203814,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-7xr5-9hcq-chf9": {
       "finding": {
@@ -203829,7 +203841,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -203840,9 +203852,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-8498-2h75-472j": {
       "finding": {
@@ -203863,7 +203879,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -203874,9 +203890,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-8cjm-8mp7-r2xf": {
       "finding": {
@@ -203897,7 +203917,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -203908,9 +203928,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-8j24-cjrq-gr2m": {
       "finding": {
@@ -203931,7 +203955,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -203942,9 +203966,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-8qcx-xf44-272x": {
       "finding": {
@@ -203965,7 +203993,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -203976,9 +204004,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-923m-gv2p-w5qp": {
       "finding": {
@@ -203999,7 +204031,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204010,9 +204042,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-crhf-3pfg-w68w": {
       "finding": {
@@ -204033,7 +204069,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204044,9 +204080,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-frmv-pr5f-9mcr": {
       "finding": {
@@ -204067,7 +204107,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204078,9 +204118,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-h7pc-vwp9-298g": {
       "finding": {
@@ -204101,7 +204145,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204112,9 +204156,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-hpr9-3m2g-3j9p": {
       "finding": {
@@ -204135,7 +204183,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204146,9 +204194,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-m9g8-fxxm-xg86": {
       "finding": {
@@ -204169,7 +204221,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204180,9 +204232,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-mxcg-2f2x-4q92": {
       "finding": {
@@ -204201,7 +204257,7 @@
         "new_today": false
       },
       "day": "2026-12-17",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-17T20:42:57.102491041Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204212,8 +204268,12 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-p3fp-8748-vqfq": {
@@ -204235,7 +204295,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204246,9 +204306,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-q238-5cxm-5c9h": {
       "finding": {
@@ -204269,7 +204333,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204280,9 +204344,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-q95w-c7qg-hrff": {
       "finding": {
@@ -204303,7 +204371,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204314,9 +204382,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-qcgg-j2x8-h9g8": {
       "finding": {
@@ -204337,7 +204409,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204348,9 +204420,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-qw25-v68c-qjf3": {
       "finding": {
@@ -204371,7 +204447,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204382,9 +204458,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-rqw2-ghq9-44m7": {
       "finding": {
@@ -204405,7 +204485,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204416,9 +204496,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-rrqc-c2jx-6jgv": {
       "finding": {
@@ -204439,7 +204523,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204450,9 +204534,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-vrcr-9hj9-jcg6": {
       "finding": {
@@ -204473,7 +204561,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204484,9 +204572,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-wqfg-m96j-85vm": {
       "finding": {
@@ -204507,7 +204599,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204518,9 +204610,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-wvqv-fj8w-qmhm": {
       "finding": {
@@ -204541,7 +204637,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204552,9 +204648,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2024-102": {
       "finding": {
@@ -204575,7 +204675,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204586,9 +204686,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2024-156": {
       "finding": {
@@ -204609,7 +204713,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204620,9 +204724,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2024-157": {
       "finding": {
@@ -204643,7 +204751,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204654,9 +204762,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2025-1": {
       "finding": {
@@ -204677,7 +204789,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204688,9 +204800,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2025-104": {
       "finding": {
@@ -204711,7 +204827,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204722,9 +204838,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2025-105": {
       "finding": {
@@ -204745,7 +204865,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204756,9 +204876,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2025-106": {
       "finding": {
@@ -204779,7 +204903,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204790,9 +204914,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2025-107": {
       "finding": {
@@ -204813,7 +204941,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204824,9 +204952,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2025-108": {
       "finding": {
@@ -204847,7 +204979,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204858,9 +204990,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2025-109": {
       "finding": {
@@ -204881,7 +205017,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204892,9 +205028,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2025-13": {
       "finding": {
@@ -204915,7 +205055,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204926,9 +205066,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2025-14": {
       "finding": {
@@ -204949,7 +205093,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204960,9 +205104,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2025-37": {
       "finding": {
@@ -204983,7 +205131,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -204994,9 +205142,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2025-47": {
       "finding": {
@@ -205017,7 +205169,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205028,9 +205180,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2026-1296": {
       "finding": {
@@ -205051,7 +205207,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205062,9 +205218,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2026-1297": {
       "finding": {
@@ -205085,7 +205245,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205096,9 +205256,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2026-3717": {
       "finding": {
@@ -205119,7 +205283,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205130,9 +205294,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2026-4035": {
       "finding": {
@@ -205153,7 +205321,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205164,9 +205332,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/body_composition_analysis/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:sqlparse:GHSA-27jp-wm6q-gp25": {
       "finding": {
@@ -205547,7 +205719,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205558,9 +205730,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-5hgc-2vfp-mqvc": {
       "finding": {
@@ -205581,7 +205757,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205592,9 +205768,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-6w2r-r2m5-xq5w": {
       "finding": {
@@ -205615,7 +205795,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205626,9 +205806,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-7xr5-9hcq-chf9": {
       "finding": {
@@ -205649,7 +205833,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205660,9 +205844,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-8498-2h75-472j": {
       "finding": {
@@ -205683,7 +205871,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205694,9 +205882,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-8cjm-8mp7-r2xf": {
       "finding": {
@@ -205717,7 +205909,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205728,9 +205920,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-8j24-cjrq-gr2m": {
       "finding": {
@@ -205751,7 +205947,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205762,9 +205958,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-8qcx-xf44-272x": {
       "finding": {
@@ -205785,7 +205985,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205796,9 +205996,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-923m-gv2p-w5qp": {
       "finding": {
@@ -205819,7 +206023,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205830,9 +206034,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-crhf-3pfg-w68w": {
       "finding": {
@@ -205853,7 +206061,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205864,9 +206072,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-frmv-pr5f-9mcr": {
       "finding": {
@@ -205887,7 +206099,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205898,9 +206110,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-h7pc-vwp9-298g": {
       "finding": {
@@ -205921,7 +206137,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205932,9 +206148,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-hpr9-3m2g-3j9p": {
       "finding": {
@@ -205955,7 +206175,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -205966,9 +206186,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-m9g8-fxxm-xg86": {
       "finding": {
@@ -205989,7 +206213,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206000,9 +206224,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-mxcg-2f2x-4q92": {
       "finding": {
@@ -206021,7 +206249,7 @@
         "new_today": false
       },
       "day": "2026-12-17",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-17T20:42:57.102491041Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206032,8 +206260,12 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-p3fp-8748-vqfq": {
@@ -206055,7 +206287,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206066,9 +206298,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-q238-5cxm-5c9h": {
       "finding": {
@@ -206089,7 +206325,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206100,9 +206336,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-q95w-c7qg-hrff": {
       "finding": {
@@ -206123,7 +206363,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206134,9 +206374,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-qcgg-j2x8-h9g8": {
       "finding": {
@@ -206157,7 +206401,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206168,9 +206412,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-qw25-v68c-qjf3": {
       "finding": {
@@ -206191,7 +206439,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206202,9 +206450,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-rqw2-ghq9-44m7": {
       "finding": {
@@ -206225,7 +206477,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206236,9 +206488,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-rrqc-c2jx-6jgv": {
       "finding": {
@@ -206259,7 +206515,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206270,9 +206526,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-vrcr-9hj9-jcg6": {
       "finding": {
@@ -206293,7 +206553,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206304,9 +206564,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-wqfg-m96j-85vm": {
       "finding": {
@@ -206327,7 +206591,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206338,9 +206602,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-wvqv-fj8w-qmhm": {
       "finding": {
@@ -206361,7 +206629,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206372,9 +206640,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2024-102": {
       "finding": {
@@ -206395,7 +206667,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206406,9 +206678,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2024-156": {
       "finding": {
@@ -206429,7 +206705,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206440,9 +206716,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2024-157": {
       "finding": {
@@ -206463,7 +206743,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206474,9 +206754,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2025-1": {
       "finding": {
@@ -206497,7 +206781,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206508,9 +206792,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2025-104": {
       "finding": {
@@ -206531,7 +206819,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206542,9 +206830,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2025-105": {
       "finding": {
@@ -206565,7 +206857,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206576,9 +206868,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2025-106": {
       "finding": {
@@ -206599,7 +206895,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206610,9 +206906,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2025-107": {
       "finding": {
@@ -206633,7 +206933,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206644,9 +206944,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2025-108": {
       "finding": {
@@ -206667,7 +206971,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206678,9 +206982,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2025-109": {
       "finding": {
@@ -206701,7 +207009,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206712,9 +207020,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2025-13": {
       "finding": {
@@ -206735,7 +207047,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206746,9 +207058,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2025-14": {
       "finding": {
@@ -206769,7 +207085,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206780,9 +207096,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2025-37": {
       "finding": {
@@ -206803,7 +207123,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206814,9 +207134,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2025-47": {
       "finding": {
@@ -206837,7 +207161,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206848,9 +207172,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2026-1296": {
       "finding": {
@@ -206871,7 +207199,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206882,9 +207210,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2026-1297": {
       "finding": {
@@ -206905,7 +207237,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206916,9 +207248,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2026-3717": {
       "finding": {
@@ -206939,7 +207275,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206950,9 +207286,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2026-4035": {
       "finding": {
@@ -206973,7 +207313,7 @@
         "new_today": false
       },
       "day": "2026-11-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-11-02T07:20:43.223134596Z",
       "last_seen": "2026-12-17T20:42:57.102491041Z",
       "resolved_at": null,
@@ -206984,9 +207324,13 @@
         "body_hash": 14080233552328891448,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 5.2.17 failed in `Backend-workout-analyzer--main/requirements.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:sqlparse:GHSA-27jp-wm6q-gp25": {
       "finding": {
