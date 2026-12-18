@@ -129926,8 +129926,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v5.5.0 failed in `services/gateway/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/gateway/go.mod:Go:github.com/go-chi/chi/v5:GHSA-vrw8-fxc6-2r93": {
       "finding": {
@@ -203872,7 +203872,7 @@
         "new_today": false
       },
       "day": "2026-12-18",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-18T05:44:47.137526931Z",
       "last_seen": "2026-12-18T05:44:47.137526931Z",
       "resolved_at": null,
@@ -203883,8 +203883,12 @@
         "body_hash": 12899973916141983373,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-7cqx-w4gp-37v7": {
@@ -203904,7 +203908,7 @@
         "new_today": false
       },
       "day": "2026-12-18",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-18T05:44:47.137526931Z",
       "last_seen": "2026-12-18T05:44:47.137526931Z",
       "resolved_at": null,
@@ -203915,8 +203919,12 @@
         "body_hash": 12899973916141983373,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-7xr5-9hcq-chf9": {
@@ -204164,7 +204172,7 @@
         "new_today": false
       },
       "day": "2026-12-18",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-18T05:44:47.137526931Z",
       "last_seen": "2026-12-18T05:44:47.137526931Z",
       "resolved_at": null,
@@ -204175,8 +204183,12 @@
         "body_hash": 12899973916141983373,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-crhf-3pfg-w68w": {
@@ -204612,7 +204624,7 @@
         "new_today": false
       },
       "day": "2026-12-18",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-18T05:44:47.137526931Z",
       "last_seen": "2026-12-18T05:44:47.137526931Z",
       "resolved_at": null,
@@ -204623,8 +204635,12 @@
         "body_hash": 12899973916141983373,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:GHSA-rqw2-ghq9-44m7": {
@@ -204834,7 +204850,7 @@
         "new_today": false
       },
       "day": "2026-12-18",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-18T05:44:47.137526931Z",
       "last_seen": "2026-12-18T05:44:47.137526931Z",
       "resolved_at": null,
@@ -204845,8 +204861,12 @@
         "body_hash": 12899973916141983373,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/body_composition_analysis/requirements.txt:PyPI:Django:PYSEC-2024-102": {
@@ -206024,7 +206044,7 @@
         "new_today": false
       },
       "day": "2026-12-18",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-18T05:44:47.137526931Z",
       "last_seen": "2026-12-18T05:44:47.137526931Z",
       "resolved_at": null,
@@ -206035,8 +206055,12 @@
         "body_hash": 12899973916141983373,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-7cqx-w4gp-37v7": {
@@ -206056,7 +206080,7 @@
         "new_today": false
       },
       "day": "2026-12-18",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-18T05:44:47.137526931Z",
       "last_seen": "2026-12-18T05:44:47.137526931Z",
       "resolved_at": null,
@@ -206067,8 +206091,12 @@
         "body_hash": 12899973916141983373,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-7xr5-9hcq-chf9": {
@@ -206316,7 +206344,7 @@
         "new_today": false
       },
       "day": "2026-12-18",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-18T05:44:47.137526931Z",
       "last_seen": "2026-12-18T05:44:47.137526931Z",
       "resolved_at": null,
@@ -206327,8 +206355,12 @@
         "body_hash": 12899973916141983373,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-crhf-3pfg-w68w": {
@@ -206764,7 +206796,7 @@
         "new_today": false
       },
       "day": "2026-12-18",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-18T05:44:47.137526931Z",
       "last_seen": "2026-12-18T05:44:47.137526931Z",
       "resolved_at": null,
@@ -206775,8 +206807,12 @@
         "body_hash": 12899973916141983373,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:GHSA-rqw2-ghq9-44m7": {
@@ -206986,7 +207022,7 @@
         "new_today": false
       },
       "day": "2026-12-18",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-18T05:44:47.137526931Z",
       "last_seen": "2026-12-18T05:44:47.137526931Z",
       "resolved_at": null,
@@ -206997,8 +207033,12 @@
         "body_hash": 12899973916141983373,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/django-be/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/django-be:Backend-workout-analyzer--main/requirements.txt:PyPI:Django:PYSEC-2024-102": {
