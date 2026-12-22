@@ -3589,7 +3589,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T02:18:37.595968964Z",
       "last_seen": "2026-12-22T02:18:37.595968964Z",
       "resolved_at": null,
@@ -3600,8 +3600,12 @@
         "body_hash": 2745313080420161793,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 26,
+        "url": "https://github.com/BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery/pull/26",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:plist:GHSA-rwwr-mcmf-whxp": {
@@ -3621,7 +3625,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T02:18:37.595968964Z",
       "last_seen": "2026-12-22T02:18:37.595968964Z",
       "resolved_at": null,
@@ -3632,8 +3636,12 @@
         "body_hash": 8253091129040120416,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 26,
+        "url": "https://github.com/BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery/pull/26",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:postcss-selector-parser:GHSA-rj75-hqrm-r3gf": {
@@ -18775,7 +18783,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/package-lock.json:npm:decompress:GHSA-mp2f-45pm-3cg9": {
       "finding": {
@@ -18839,7 +18847,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/package-lock.json:npm:deepmerge:GHSA-gcqx-w48m-w2h4": {
       "finding": {
@@ -19764,8 +19772,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 4.3.0 failed in `Bityacht.io.V1.0.0/backstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_27_03_470Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/package-lock.json:npm:ip:GHSA-2p57-rm9w-gvfp": {
       "finding": {
@@ -20211,8 +20219,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: ict, or retry\nnpm error this command with --force or --legacy-peer-deps\nnpm error to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-11-02T09_44_49_861Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_26_31_747Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/package-lock.json:npm:koa:GHSA-7gcc-r8m5-44qm": {
       "finding": {
@@ -20243,8 +20251,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: ict, or retry\nnpm error this command with --force or --legacy-peer-deps\nnpm error to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-11-02T09_44_49_861Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_26_31_747Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/package-lock.json:npm:koa:GHSA-hmmp-q352-cg4j": {
       "finding": {
@@ -20275,8 +20283,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_26_31_747Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/package-lock.json:npm:koa:GHSA-jgmv-j7ww-jx2x": {
       "finding": {
@@ -20307,8 +20315,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: ict, or retry\nnpm error this command with --force or --legacy-peer-deps\nnpm error to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-11-02T09_44_49_861Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_26_31_747Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/package-lock.json:npm:koa:GHSA-x2rg-q646-7m2v": {
       "finding": {
@@ -20339,8 +20347,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: ict, or retry\nnpm error this command with --force or --legacy-peer-deps\nnpm error to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-11-02T09_44_49_861Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_26_31_747Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/package-lock.json:npm:launch-editor:GHSA-587h-7wmj-h5pm": {
       "finding": {
@@ -28246,7 +28254,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T02:18:37.595968964Z",
       "last_seen": "2026-12-22T02:18:37.595968964Z",
       "resolved_at": null,
@@ -28257,8 +28265,12 @@
         "body_hash": 517852431133446951,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/yarn.lock:npm:ip:GHSA-2p57-rm9w-gvfp": {
@@ -28512,7 +28524,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/yarn.lock`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/yarn.lock:npm:koa:GHSA-7gcc-r8m5-44qm": {
@@ -28544,7 +28556,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/yarn.lock`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/yarn.lock:npm:koa:GHSA-hmmp-q352-cg4j": {
@@ -28576,8 +28588,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/yarn.lock`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/yarn.lock:npm:koa:GHSA-jgmv-j7ww-jx2x": {
       "finding": {
@@ -28608,7 +28620,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/yarn.lock`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/yarn.lock:npm:koa:GHSA-x2rg-q646-7m2v": {
@@ -28640,7 +28652,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/backstage/yarn.lock`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/backstage/yarn.lock:npm:launch-editor:GHSA-587h-7wmj-h5pm": {
@@ -36842,7 +36854,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/package-lock.json:npm:decompress:GHSA-mp2f-45pm-3cg9": {
       "finding": {
@@ -36906,7 +36918,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/package-lock.json:npm:deepmerge:GHSA-gcqx-w48m-w2h4": {
       "finding": {
@@ -37863,8 +37875,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 4.3.0 failed in `Bityacht.io.V1.0.0/frontstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_27_05_434Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/package-lock.json:npm:ip:GHSA-2p57-rm9w-gvfp": {
       "finding": {
@@ -38342,8 +38354,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: ict, or retry\nnpm error this command with --force or --legacy-peer-deps\nnpm error to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-11-02T09_44_52_937Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_26_52_216Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/package-lock.json:npm:koa:GHSA-7gcc-r8m5-44qm": {
       "finding": {
@@ -38374,8 +38386,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: ict, or retry\nnpm error this command with --force or --legacy-peer-deps\nnpm error to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-11-02T09_44_52_937Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_26_52_216Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/package-lock.json:npm:koa:GHSA-hmmp-q352-cg4j": {
       "finding": {
@@ -38406,8 +38418,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_26_52_216Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/package-lock.json:npm:koa:GHSA-jgmv-j7ww-jx2x": {
       "finding": {
@@ -38438,8 +38450,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: ict, or retry\nnpm error this command with --force or --legacy-peer-deps\nnpm error to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-11-02T09_44_52_937Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_26_52_216Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/package-lock.json:npm:koa:GHSA-x2rg-q646-7m2v": {
       "finding": {
@@ -38470,8 +38482,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: ict, or retry\nnpm error this command with --force or --legacy-peer-deps\nnpm error to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-11-02T09_44_52_937Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_26_52_216Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/package-lock.json:npm:launch-editor:GHSA-587h-7wmj-h5pm": {
       "finding": {
@@ -46624,7 +46636,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/yarn.lock:npm:decompress:GHSA-mp2f-45pm-3cg9": {
       "finding": {
@@ -46688,7 +46700,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/yarn.lock:npm:deepmerge:GHSA-gcqx-w48m-w2h4": {
       "finding": {
@@ -47669,7 +47681,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T02:18:37.595968964Z",
       "last_seen": "2026-12-22T02:18:37.595968964Z",
       "resolved_at": null,
@@ -47680,8 +47692,12 @@
         "body_hash": 517852431133446951,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 79,
+        "url": "https://github.com/BabyGrootCICD/bityacht.io/pull/79",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/yarn.lock:npm:ip:GHSA-2p57-rm9w-gvfp": {
@@ -48164,7 +48180,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/yarn.lock`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/yarn.lock:npm:koa:GHSA-7gcc-r8m5-44qm": {
@@ -48196,7 +48212,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/yarn.lock`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/yarn.lock:npm:koa:GHSA-hmmp-q352-cg4j": {
@@ -48228,8 +48244,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/yarn.lock`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/yarn.lock:npm:koa:GHSA-jgmv-j7ww-jx2x": {
       "finding": {
@@ -48260,7 +48276,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/yarn.lock`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/yarn.lock:npm:koa:GHSA-x2rg-q646-7m2v": {
@@ -48292,7 +48308,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 2.16.4 failed in `Bityacht.io.V1.0.0/frontstage/yarn.lock`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/bityacht.io:Bityacht.io.V1.0.0/frontstage/yarn.lock:npm:launch-editor:GHSA-587h-7wmj-h5pm": {
@@ -62865,7 +62881,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T02:18:37.595968964Z",
       "last_seen": "2026-12-22T02:18:37.595968964Z",
       "resolved_at": null,
@@ -62876,8 +62892,12 @@
         "body_hash": 631632020236644388,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:ip-address:GHSA-h3mg-xc3c-68pw": {
@@ -63279,7 +63299,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T02:18:37.595968964Z",
       "last_seen": "2026-12-22T02:18:37.595968964Z",
       "resolved_at": null,
@@ -63290,8 +63310,12 @@
         "body_hash": 17360731846391340562,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:semver:GHSA-rfgr-cjwv-66j6": {
@@ -84614,8 +84638,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GHSA-pxq6-2prw-chj9": {
       "finding": {
@@ -85013,7 +85037,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/golang-jwt/jwt:GHSA-mh63-6h87-95cp": {
@@ -96485,7 +96509,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:pbkdf2:GHSA-477h-4r7f-fvrx": {
@@ -122315,7 +122339,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:qs:GHSA-6pq8-jhm2-2vcw": {
@@ -126020,8 +126044,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 5.0.1 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:postcss:GHSA-6g55-p6wh-862q": {
       "finding": {
@@ -128294,7 +128318,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
+      "fix_attempts": 10,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-6m9p-4h64-m6vh": {
@@ -128327,7 +128351,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-7cfq-22r6-qp73": {
@@ -128359,8 +128383,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-pxq6-2prw-chj9": {
       "finding": {
@@ -128392,7 +128416,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
+      "fix_attempts": 10,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-rg2x-37c3-w2rh": {
@@ -128425,7 +128449,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
+      "fix_attempts": 10,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-vp62-88p7-qqf5": {
@@ -128458,7 +128482,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
+      "fix_attempts": 10,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-x86f-5xw2-fm2r": {
@@ -128491,7 +128515,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
+      "fix_attempts": 10,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2025-3829": {
@@ -128524,7 +128548,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
+      "fix_attempts": 10,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-4883": {
@@ -128557,7 +128581,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
+      "fix_attempts": 10,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-4887": {
@@ -128590,7 +128614,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
+      "fix_attempts": 10,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5617": {
@@ -128623,7 +128647,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
+      "fix_attempts": 10,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5668": {
@@ -128656,7 +128680,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
+      "fix_attempts": 10,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5746": {
@@ -128689,7 +128713,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
+      "fix_attempts": 10,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-7067": {
@@ -128722,7 +128746,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/golang-jwt/jwt:GHSA-mh63-6h87-95cp": {
@@ -144507,7 +144531,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T02:18:37.595968964Z",
       "last_seen": "2026-12-22T02:18:37.595968964Z",
       "resolved_at": null,
@@ -144518,8 +144542,12 @@
         "body_hash": 10379950042653159645,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 180,
+        "url": "https://github.com/Jest-Test-Team/jest-test-templete/pull/180",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/jest-test-templete:3.eth-smart-contract-frontend/eth-project/frontend/package-lock.json:npm:http-proxy-middleware:GHSA-4www-5p9h-95mh": {
@@ -156691,7 +156719,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/jest-test-templete:4.Stock-trade-simulation/package-lock.json:npm:koa:GHSA-jgmv-j7ww-jx2x": {
       "finding": {
@@ -182009,7 +182037,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T02:18:37.595968964Z",
       "last_seen": "2026-12-22T02:18:37.595968964Z",
       "resolved_at": null,
@@ -182020,8 +182048,12 @@
         "body_hash": 4036802321257500313,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 187,
+        "url": "https://github.com/Jest-Test-Team/redis-lab/pull/187",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/redis-lab:apps/frontend/package-lock.json:npm:postcss:GHSA-6g55-p6wh-862q": {
@@ -183497,8 +183529,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.1 failed in `src/lab-contexteng-main/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_28_02_005Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/lab-contexteng-main/package-lock.json:npm:picomatch:GHSA-3v7f-55p6-f55p": {
       "finding": {
@@ -185373,7 +185405,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T02:18:37.595968964Z",
       "last_seen": "2026-12-22T02:18:37.595968964Z",
       "resolved_at": null,
@@ -185384,8 +185416,12 @@
         "body_hash": 1863643072759573045,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 187,
+        "url": "https://github.com/Jest-Test-Team/redis-lab/pull/187",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/requirements-dev.txt:PyPI:docutils:GHSA-v94f-35v7-v735": {
@@ -185405,7 +185441,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T02:18:37.595968964Z",
       "last_seen": "2026-12-22T02:18:37.595968964Z",
       "resolved_at": null,
@@ -185416,8 +185452,12 @@
         "body_hash": 1863643072759573045,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 187,
+        "url": "https://github.com/Jest-Test-Team/redis-lab/pull/187",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/remote-mcp-server:package-lock.json:npm:@ai-sdk/provider-utils:GHSA-866g-f22w-33x8": {
