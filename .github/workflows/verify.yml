@@ -1,5 +1,6 @@
-# Every 4 hours: merge green fix PRs, re-check unresolved findings, close
-# resolved tickets, and archive days whose findings are all resolved.
+# Every 4 hours: re-check unresolved findings and archive resolved days.
+# Report-only (dry run): fix PRs, review requests and issue closing are done
+# by vuln-sentinel-fix-bot[bot]; nothing here writes with a personal token.
 name: vuln-sentinel verify
 on:
   schedule:
@@ -20,15 +21,13 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version: stable
-      - uses: BabyGrootCICD/cve_validator_patcher@v1
+      - uses: dennislee928/vuln-sentinel@v1
         with:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: verify
-      - uses: BabyGrootCICD/cve_validator_patcher@v1
-        with:
-          token: ${{ secrets.SENTINEL_TOKEN }}
-          mode: fix
-      - uses: BabyGrootCICD/cve_validator_patcher@v1
+          dry-run: "true"
+      - uses: dennislee928/vuln-sentinel@v1
         with:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: archive
+          dry-run: "true"
